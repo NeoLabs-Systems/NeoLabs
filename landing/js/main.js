@@ -106,26 +106,13 @@
     dirty = 60;
   }
 
-  /* ---------- reveals and count-ups ---------- */
-  function countUp(c) {
-    const to = parseInt(c.getAttribute('data-count'), 10) || 0;
-    if (still || to === 0) { c.textContent = String(to); return; }
-    const start = performance.now();
-    const tick = (t) => {
-      const p = clamp((t - start) / 1500);
-      c.textContent = String(Math.round(to * easeOut(p)));
-      if (p < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  }
-
+  /* ---------- reveals ---------- */
   let routerSeen = false;
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (!e.isIntersecting) return;
         e.target.classList.add('in');
-        qa('[data-count]', e.target).forEach(countUp);
         io.unobserve(e.target);
       });
     }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });

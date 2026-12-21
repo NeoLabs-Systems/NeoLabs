@@ -15,9 +15,6 @@
   <meta property="og:image" content="{{meta.image}}"></sc-if>
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/logos/neocloud.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380;0,9..144,420;1,9..144,380;1,9..144,420&amp;family=IBM+Plex+Mono:wght@450;500;600&amp;family=Inter:wght@440;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/neocloud.css">
 </head>
 <body>
@@ -56,7 +53,7 @@
             <a class="btn btn-p" href="#install">Get started<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
             <a class="btn btn-g" href="#security">How the encryption works</a>
           </div>
-          <p class="platforms rv" style="--d:4">Docker · Windows · macOS · Linux · Android · AGPL-3.0</p>
+          <p class="platforms rv" style="--d:4">AGPL-3.0, for Docker, Windows, macOS, Linux and Android</p>
         </div>
 
         <div class="vault rv" style="--d:2" role="img" aria-label="NeoCloud's key hierarchy drawn as orbits: a master key at the centre, one key per account, one key per file, and files sealed in 64 KB segments">
@@ -96,7 +93,7 @@
     <section class="sec" id="why">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>Why NeoCloud</p>
+          <p class="eyebrow rv">Why NeoCloud</p>
           <h2 class="h2 rv" style="--d:1">A cloud that <em>stays out of the way.</em></h2>
         </div>
         <div class="pillars">
@@ -108,7 +105,7 @@
           <div class="pl spot rv" style="--d:1" data-spot>
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4C10 4 5 10 4.5 19.5M20 4c0 9-6 14-15.5 15.5M20 4L9 15"></path></svg></span>
             <h3>Light and quick.</h3>
-            <p>One Node process and one SQLite file. No PHP stack, no plugin store, no weekly update ritual.</p>
+            <p>One Go binary and one SQLite file. No PHP stack, no plugin store, no weekly update ritual.</p>
           </div>
           <div class="pl spot rv" style="--d:2" data-spot>
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 20c.6-3.4 3-5.4 6-5.4s5.4 2 6 5.4"></path><circle cx="17" cy="9" r="2.4"></circle><path d="M16.5 14.2c2.4.2 4 1.9 4.5 4.8"></path></svg></span>
@@ -128,14 +125,14 @@
     <section class="sec" id="security" style="background: var(--bg-2); border-block: 1px solid var(--line)">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>Security</p>
+          <p class="eyebrow rv">Security</p>
           <h2 class="h2 rv" style="--d:1">Keys all <em>the way down.</em></h2>
           <p class="lede rv" style="--d:2">A master key on your server protects one key per person, and each of those protects one key per file. Pick a level to see what it does.</p>
         </div>
         <div class="keys">
           <div class="ladder rv" role="group" aria-label="Key levels">
             <sc-for list="{{levels}}" as="l">
-              <button class="lv {{l.cls}}" type="button" data-level="{{$index}}" aria-pressed="{{l.pressed}}"><span class="n">{{l.n}}</span><span><b>{{l.title}}</b><span>{{l.sub}}</span></span><span class="w">{{l.where}}</span></button>
+              <button class="lv {{l.cls}}" type="button" data-level="{{$index}}" aria-pressed="{{l.pressed}}"><span><b>{{l.title}}</b><span>{{l.sub}}</span></span><span class="w">{{l.where}}</span></button>
             </sc-for>
           </div>
           <div class="kpanel rv" style="--d:1">
@@ -165,7 +162,7 @@
     <section class="sec">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>What it does</p>
+          <p class="eyebrow rv">What it does</p>
           <h2 class="h2 rv" style="--d:1">Everything a file cloud should do. <em>Nothing it shouldn’t.</em></h2>
         </div>
         <div class="feats">
@@ -184,7 +181,7 @@
     <section class="sec" id="backups" style="padding-top: 0">
       <div class="wrap bk">
         <div style="display: grid; gap: 22px">
-          <p class="eyebrow rv"><i class="pip"></i>Backups</p>
+          <p class="eyebrow rv">Backups</p>
           <h2 class="h2 rv" style="--d:1">A second copy, <em>without a second thought.</em></h2>
           <p class="lede rv" style="--d:2">Every night NeoCloud copies what changed to a second place you choose. Only new files travel, old snapshots are pruned on schedule, and the copy is as encrypted as the original.</p>
           <ul class="bk-list rv" style="--d:3">
@@ -211,7 +208,7 @@
     <section class="sec" id="devices" style="padding-top: 0">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>Devices</p>
+          <p class="eyebrow rv">Devices</p>
           <h2 class="h2 rv" style="--d:1">One cloud, <em>every device.</em></h2>
         </div>
         <div class="devs">
@@ -228,7 +225,7 @@
       <div class="wrap">
         <div class="move rv">
           <div style="display: grid; gap: 14px">
-            <p class="eyebrow"><i class="pip"></i>Coming from Nextcloud</p>
+            <p class="eyebrow">Coming from Nextcloud</p>
             <h2>Bring everything over <em>in one import.</em></h2>
           </div>
           <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></span>
@@ -245,7 +242,7 @@
     <section class="sec" id="install" style="padding-top: 0">
       <div class="wrap inst">
         <div style="display: grid; gap: 20px">
-          <p class="eyebrow rv"><i class="pip"></i>Get started</p>
+          <p class="eyebrow rv">Get started</p>
           <h2 class="h2 rv" style="--d:1; font-size: clamp(42px, 4.8vw, 72px)">Up and running <em>in minutes.</em></h2>
           <p class="lede rv" style="--d:2">Runs on a home server, a NAS or a small VPS. NeoCloud creates its keys on the first start, and the first account you create becomes the administrator.</p>
         </div>

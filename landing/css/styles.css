@@ -1,3 +1,7 @@
+@font-face { font-family: "Geist"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../fonts/geist-variable-latin.woff") format("woff"); }
+@font-face { font-family: "Geist Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/geist-mono-400-latin.woff") format("woff"); }
+@font-face { font-family: "Geist Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/geist-mono-500-latin.woff") format("woff"); }
+
 html { scroll-behavior: smooth; }
 body { margin: 0; background: #0e1511; }
 @media (prefers-color-scheme: light) { body { background: #f4f1e8; } }
@@ -16,9 +20,9 @@ body { margin: 0; background: #0e1511; }
   /* the app surface stays dark in both themes, as on the product pages */
   --a-bg: #0e1511; --a-card: #171f1a; --a-well: #1c261f; --a-ink: #ecefe5; --a-ink-2: #aeb7a6; --a-ink-3: #8b9584;
   --a-line: rgba(224,240,224,.09); --a-line-2: rgba(224,240,224,.16); --a-gold: #e1b052; --a-ok: #74c07c; --a-bad: #de8a78;
-  --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --gutter: clamp(16px, 4.5vw, 48px);
   --vh: 860px;
   --ease: cubic-bezier(.16,1,.3,1);
@@ -56,7 +60,6 @@ body { margin: 0; background: #0e1511; }
 /* ---------- shared type ---------- */
 .wrap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: var(--gutter); position: relative; }
 .eyebrow { display: flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-ink); }
-.pip { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 5px var(--gold-soft); animation: pip 2.8s ease-in-out infinite; }
 .nl em { font-style: italic; color: var(--gold-ink); }
 .h2 { font-family: var(--serif); font-weight: 420; font-variation-settings: "opsz" 144; font-size: clamp(42px, 6.4vw, 96px); line-height: 1; letter-spacing: -.035em; text-wrap: balance; }
 .h3 { font-family: var(--serif); font-weight: 420; font-variation-settings: "opsz" 96; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -.028em; text-wrap: balance; }
@@ -207,9 +210,8 @@ body { margin: 0; background: #0e1511; }
 .cl-segs { display: grid; grid-template-columns: repeat(16, minmax(0, 1fr)); gap: 3px; }
 .cl-segs i { height: 12px; border-radius: 3px; background: var(--a-well); border: 1px solid var(--a-line); animation: cl-seal 6s steps(1) infinite; animation-delay: calc(var(--i) * .22s); }
 .cl-keys { display: grid; gap: 6px; margin-top: 4px; }
-.cl-keys li { display: grid; grid-template-columns: 34px auto minmax(0, 1fr); align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--a-well); border: 1px solid var(--a-line); font-size: 14px; }
+.cl-keys li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--a-well); border: 1px solid var(--a-line); font-size: 14px; }
 .cl-keys li span:last-child { color: var(--a-ink-3); font-family: var(--mono); font-size: 12px; text-align: right; }
-.cl-n { font-family: var(--mono); font-size: 12px; color: var(--a-gold); }
 @keyframes cl-fill { 0% { transform: scaleX(.08); } 80%, 100% { transform: scaleX(1); } }
 @keyframes cl-seal { 0% { background: var(--a-well); border-color: var(--a-line); } 6%, 100% { background: rgba(225,176,82,.75); border-color: rgba(225,176,82,.9); } }
 .chap-copy { position: relative; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }

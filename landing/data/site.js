@@ -30,7 +30,7 @@ const PRODUCTS = [
   { id: 'neoagent', name: 'NeoAgent', short: 'acts on it', verb: 'Acts', logo: 'assets/logos/neoagent.svg',
     tagline: 'The personal AI agent you host yourself.',
     body: 'Its own computer, a memory, a schedule and a voice. It keeps working after you close the tab, and you can watch it or take over at any point.',
-    facts: [{ n: '42', t: 'triggers, from new mail to Home Assistant' }, { n: '24', t: 'chat channels with one shared context' }, { n: '1', t: 'private cloud computer for each account' }],
+    facts: [{ n: '42', t: 'triggers, from new mail to Home Assistant' }, { n: '25', t: 'chat channels with one shared context' }, { n: '1', t: 'private cloud computer for each account' }],
     repo: 'https://github.com/NeoLabs-Systems/NeoAgent', docs: 'https://neolabs-systems.github.io/NeoAgent/docs/', docsLabel: 'Docs', isAgent: true,
     cmd: 'bash <(curl -fsSL https://raw.githubusercontent.com/NeoLabs-Systems/NeoAgent/main/install.sh)',
     then: 'Then open http://localhost:3333', note: 'Also as a desktop app for macOS, Windows and Linux, or with Docker.' },
@@ -44,7 +44,7 @@ const PRODUCTS = [
   { id: 'neocloud', name: 'NeoCloud', short: 'keeps your files', verb: 'Keeps', logo: 'assets/logos/neocloud.svg', status: 'In development', page: 'neocloud.html',
     tagline: 'Your files. Your server. Encrypted.',
     body: 'Self-hosted file storage for the whole household or team. One process, one database, and every file encrypted with its own key before it touches the disk.',
-    facts: [{ n: 'AES', t: '256-bit encryption for every file at rest, in authenticated 64 KB segments' }, { n: '1', t: 'process: Node and SQLite, no PHP and no plugin store' }, { n: '4', t: 'backup targets: NAS, SFTP, S3 and WebDAV' }],
+    facts: [{ n: 'AES', t: '256-bit encryption for every file at rest, in authenticated 64 KB segments' }, { n: '1', t: 'process: Go and SQLite, no PHP and no plugin store' }, { n: '4', t: 'backup targets: NAS, SFTP, S3 and WebDAV' }],
     repo: 'https://github.com/NeoLabs-Systems/NeoCloud', docs: 'https://github.com/NeoLabs-Systems/NeoCloud/blob/main/docs/getting-started.md', docsLabel: 'Docs', isCloud: true,
     cmd: 'bash <(curl -fsSL https://raw.githubusercontent.com/NeoLabs-Systems/NeoCloud/main/install.sh)',
     then: 'Then open http://localhost:3344', note: 'Back up the master key right away with neocloud keys export.' }
@@ -73,7 +73,7 @@ const PRESETS = [
   { name: 'Cheapest', order: [3, 0, 1, 2, 4] }, { name: 'Best', order: [1, 4, 0, 2, 3] }
 ];
 
-const STATS = [{ n: 80, suffix: '+', t: 'model providers behind one endpoint' }, { n: 42, suffix: '', t: 'triggers that wake an agent' }, { n: 24, suffix: '', t: 'chat channels, one shared context' }, { n: 0, suffix: '', t: 'prompts in NeoRouter’s logs' }];
+const STATS = [{ n: 80, suffix: '+', t: 'model providers behind one endpoint' }, { n: 42, suffix: '', t: 'triggers that wake an agent' }, { n: 25, suffix: '', t: 'chat channels, one shared context' }, { n: 0, suffix: '', t: 'prompts in NeoRouter’s logs' }];
 
 const LEDGER = [
   { k: 'Runs on', a: 'Your hardware', b: 'The vendor’s cloud' },

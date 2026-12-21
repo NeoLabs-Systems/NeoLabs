@@ -15,9 +15,6 @@
   <meta property="og:image" content="{{meta.url}}assets/social-preview.png"></sc-if>
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/logos/neolabs.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380;0,9..144,420;0,9..144,560;1,9..144,380;1,9..144,420&amp;family=IBM+Plex+Mono:wght@450;500;600&amp;family=Inter:wght@440;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <noscript><style>.orbit-slot, .rail { display: none; } .hero-grid { grid-template-columns: minmax(0, 1fr); } .story-track, .story-stage { height: auto; } .story-stage { position: static; } .sts { display: grid; gap: 72px; } .st { position: static; opacity: 1; visibility: visible; }</style></noscript>
 </head>
@@ -60,7 +57,7 @@
       <canvas class="hero-cv" data-orbit aria-hidden="true"></canvas>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow fade-in"><i class="pip"></i>Self-hosted · Open source</p>
+          <p class="eyebrow fade-in">Self-hosted and open source</p>
           <h1 class="hx" aria-label="AI you actually own.">
             <span class="ln" style="--d:0" aria-hidden="true"><span>AI you</span></span>
             <span class="ln" style="--d:1" aria-hidden="true"><span>actually</span></span>
@@ -71,7 +68,7 @@
             <a class="btn btn-p" href="#install" data-mag>Get started<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
             <a class="btn btn-g" href="#how" data-mag>See how it fits together</a>
           </div>
-          <p class="hero-tags fade-in">AGPL-3.0 · Docker · macOS · Windows · Linux</p>
+          <p class="hero-tags fade-in">AGPL-3.0, for Docker, macOS, Windows and Linux</p>
         </div>
         <div class="orbit-slot" data-anchor>
           <span class="core-tag">Your server</span>
@@ -82,17 +79,10 @@
       </div>
     </section>
 
-    <div class="ticker" aria-label="Works with Groq, Google Gemini, Cerebras, Mistral, OpenRouter and many more model providers">
-      <div class="ticker-in" aria-hidden="true">
-        <ul><sc-for list="{{providers}}" as="v"><li>{{v}}</li></sc-for></ul>
-        <ul><sc-for list="{{providers}}" as="v"><li>{{v}}</li></sc-for></ul>
-      </div>
-    </div>
-
     <!-- THESIS: words light up with the scroll -->
     <section class="sec" data-thesis>
       <div class="wrap">
-        <p class="eyebrow rv" style="margin-bottom: 30px"><i class="pip"></i>The idea</p>
+        <p class="eyebrow rv" style="margin-bottom: 30px">The idea</p>
         <p class="thesis">
           <sc-for list="{{thesis}}" as="w"><span class="w {{w.cls}}" data-w>{{w.t}}</span></sc-for>
         </p>
@@ -190,7 +180,7 @@
     <section class="sec" id="systems" aria-label="The systems">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>The systems</p>
+          <p class="eyebrow rv">The systems</p>
           <h2 class="h2 rv" style="--d:1">Complete alone. <em>Better together.</em></h2>
         </div>
         <div class="chaps">
@@ -220,10 +210,10 @@
                     <div class="cl-segs" aria-hidden="true"><sc-for list="{{segs}}" as="s"><i style="--i:{{s.i}}"></i></sc-for></div>
                     <div class="app-h" style="letter-spacing: 0"><span>Encrypting in 64 KB segments</span><span>Sample upload</span></div>
                     <ul class="cl-keys">
-                      <li><span class="cl-n">01</span><b>Master key</b><span>on your server</span></li>
-                      <li><span class="cl-n">02</span><b>Account key</b><span>one per person</span></li>
-                      <li><span class="cl-n">03</span><b>File key</b><span>one per file</span></li>
-                      <li><span class="cl-n">04</span><b>Vault folders</b><span>encrypted on your devices</span></li>
+                      <li><b>Master key</b><span>on your server</span></li>
+                      <li><b>Account key</b><span>one per person</span></li>
+                      <li><b>File key</b><span>one per file</span></li>
+                      <li><b>Vault folders</b><span>encrypted on your devices</span></li>
                     </ul>
                   </div>
                 </sc-if>
@@ -280,7 +270,7 @@
       <div class="wrap">
         <div class="stats">
           <sc-for list="{{stats}}" as="s">
-            <div class="stat rv" style="--d:{{$index}}"><b><span data-count="{{s.n}}">{{s.n}}</span>{{s.suffix}}</b><span>{{s.t}}</span></div>
+            <div class="stat rv" style="--d:{{$index}}"><b>{{s.n}}{{s.suffix}}</b><span>{{s.t}}</span></div>
           </sc-for>
         </div>
       </div>
@@ -290,7 +280,7 @@
     <section class="sec">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>The seams</p>
+          <p class="eyebrow rv">The seams</p>
           <h2 class="h2 rv" style="--d:1">Each one makes the others <em>better.</em></h2>
           <p class="lede rv" style="--d:2">No required suite and no shared cloud. Run one, and connect the next when you want it.</p>
         </div>
@@ -324,7 +314,7 @@
     <section class="sec" id="why" style="background: var(--bg-2); border-block: 1px solid var(--line)">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>Why NeoLabs</p>
+          <p class="eyebrow rv">Why NeoLabs</p>
           <h2 class="h2 rv" style="--d:1">A hosted assistant rents you all of this. <em>Here you keep it.</em></h2>
         </div>
         <div class="ledger">
@@ -345,7 +335,7 @@
     <section class="sec">
       <div class="wrap">
         <div class="sec-head">
-          <p class="eyebrow rv"><i class="pip"></i>Boundaries</p>
+          <p class="eyebrow rv">Boundaries</p>
           <h2 class="h2 rv" style="--d:1">Promises, <em>written in code.</em></h2>
         </div>
         <div class="bento">
@@ -364,7 +354,7 @@
     <!-- REAL SCREENS -->
     <section style="padding-bottom: clamp(84px, 11vw, 168px)" data-gal aria-label="Screens from the apps">
       <div class="wrap sec-head">
-        <p class="eyebrow rv"><i class="pip"></i>In the apps</p>
+        <p class="eyebrow rv">In the apps</p>
         <h2 class="h2 rv" style="--d:1">Already running.</h2>
       </div>
       <div class="gal">
@@ -386,7 +376,7 @@
     <section class="sec" id="install" style="padding-top: 0">
       <div class="wrap inst">
         <div class="inst-copy">
-          <p class="eyebrow rv"><i class="pip"></i>Get started</p>
+          <p class="eyebrow rv">Get started</p>
           <h2 class="h2 rv" style="--d:1; font-size: clamp(42px, 4.8vw, 72px)">One command. <em>Your machine.</em></h2>
           <p class="lede rv" style="--d:2">Start with whichever one you need today. Each runs on a home server, a NAS, a VPS or your own computer, and the first account you create becomes the administrator.</p>
         </div>
